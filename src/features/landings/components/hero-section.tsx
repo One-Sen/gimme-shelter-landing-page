@@ -1,9 +1,7 @@
 "use client";
 
-import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
-import Link from "next/link";
 import { useLanguage } from "@/components/providers/language-provider";
 
 export function HeroSection() {
@@ -278,13 +276,7 @@ export function HeroSection() {
             <p className="text-sm md:text-xl text-white/80 mb-8 drop-shadow-md">
               {t('landing.hero.content1.description')}
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/auth/register">
-                <Button size="lg" className="text-lg px-8 py-6 pointer-events-auto bg-white text-black hover:bg-white/90">
-                  {t('landing.hero.content1.cta')}
-                </Button>
-              </Link>
-            </div>
+
           </motion.div>
 
           {/* Content 2 - Our Features */}

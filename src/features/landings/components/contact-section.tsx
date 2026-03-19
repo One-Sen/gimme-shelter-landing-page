@@ -18,7 +18,7 @@ export function ContactSection() {
       icon: MapPin,
       label: t('landing.contact.address_label'),
       value: t('landing.contact.address'),
-      href: "https://goo.gl/maps/xyz",
+      href: "https://maps.app.goo.gl/Q8RTsRvcj9LLxAkH6",
     },
     {
       icon: Phone,
@@ -110,6 +110,27 @@ export function ContactSection() {
                   {t('landing.contact.consultation_description')}
                 </p>
               </div>
+            </motion.div>
+
+            {/* Google Map Embed */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.6, delay: 0.4 }}
+              viewport={{ once: true }}
+              className="w-full h-[400px] rounded-3xl overflow-hidden border border-border/50 shadow-2xl relative"
+            >
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3943.435728073874!2d115.11944444444!3d-8.6297222222222!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd2392762f02549%3A0x8673322194917578!2sGimme%20Shelter%20Bali!5e0!3m2!1sen!2sid!4v1710927278000!5m2!1sen!2sid"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen={true}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Gimme Shelter Bali Location"
+                className="grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-700"
+              />
             </motion.div>
           </motion.div>
         </div>

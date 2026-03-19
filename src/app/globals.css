@@ -78,16 +78,16 @@
   --sidebar-ring: oklch(0.708 0 0);
 
   /* Layout variables */
-  --features-margin-top: -200vh;
-  --features-padding-top: 250vh;
-  --hero-height: 400vh;
+  --features-margin-top: -30vh;
+  --features-padding-top: 40vh;
+  --hero-height: 350vh;
 }
 
 @media (max-width: 768px) {
   :root {
-    --features-margin-top: -120vh;
-    --features-padding-top: 150vh;
-    --hero-height: 350vh;
+    --features-margin-top: -15vh;
+    --features-padding-top: 25vh;
+    --hero-height: 300vh;
   }
 }
 
